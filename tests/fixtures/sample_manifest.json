@@ -1,0 +1,58 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://api.bl.uk/metadata/iiif/ark:/81055/vdc_100000000357.0x000001/manifest.json",
+    "@type": "sc:Manifest",
+    "label": "Royal MS 10 E IV",
+    "metadata": [
+        {
+            "label": "Title",
+            "value": "Smithfield Decretals"
+        },
+        {
+            "label": "Date",
+            "value": "c. 1340"
+        },
+        {
+            "label": "Origin",
+            "value": "Toulouse, France"
+        },
+        {
+            "label": "Language",
+            "value": "Latin"
+        },
+        {
+            "label": "Shelfmark",
+            "value": "Royal MS 10 E IV"
+        }
+    ],
+    "sequences": [
+        {
+            "canvases": [
+                {
+                    "label": "f. 1r",
+                    "images": [
+                        {
+                            "resource": {
+                                "@id": "https://api.bl.uk/image/iiif/ark:/81055/vdc_100000000357.0x000002/full/full/0/default.jpg",
+                                "width": 1000,
+                                "height": 1500
+                            }
+                        }
+                    ]
+                },
+                {
+                    "label": "f. 1v",
+                    "images": [
+                        {
+                            "resource": {
+                                "@id": "https://api.bl.uk/image/iiif/ark:/81055/vdc_100000000357.0x000003/full/full/0/default.jpg",
+                                "width": 1000,
+                                "height": 1500
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

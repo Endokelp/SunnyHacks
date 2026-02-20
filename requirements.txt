@@ -1,0 +1,9 @@
+requests
+python-dotenv
+pytest
+pydantic
+requests-mock
+geopy
+fastapi
+uvicorn
+# -r requirements-ml.txt (ML dependencies handled separately to support light environments)

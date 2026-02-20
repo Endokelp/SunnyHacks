@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-vellum font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 50% 50%, rgba(26, 26, 26, 0.7), rgba(15, 15, 15, 1));
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    z-index: 1000;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif font-bold tracking-tight text-vellum-paper;
+  }
+
+  /* Custom scrollbar for manuscript feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-charcoal;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-bronze/30 border border-charcoal rounded-full hover:bg-bronze/50;
+  }
+}
+
+@layer components {
+  .vellum-card {
+    @apply bg-charcoal-light border border-bronze/20 rounded-sm shadow-xl transition-all duration-300;
+  }
+
+  .vellum-card:hover {
+    @apply border-bronze/40 shadow-bronze/5;
+  }
+
+  .manuscript-text {
+    @apply font-serif leading-relaxed italic text-vellum/90;
+  }
+
+  .accent-line {
+    @apply h-px bg-gradient-to-r from-transparent via-bronze/50 to-transparent my-4;
+  }
+}
+
+/* Leaflet Overrides */
+.leaflet-container {
+  background: #1a1a1a !important;
+}
+
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
